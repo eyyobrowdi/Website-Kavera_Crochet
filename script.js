@@ -9,7 +9,7 @@ const produk = [
         kategori: "aksesoris",
         harga: 171500,
         deskripsi: "Topi rajut bermotif warna-warni dengan tepi bergelombang.",
-        gambar: "images/bucket-hat.jpg",
+        gambar: "bucket-hat.jpg",
         shopee: "https://id.shp.ee/DsqWXmMt"
     },
     {
@@ -18,7 +18,7 @@ const produk = [
         kategori: "aksesoris",
         harga: 85000,
         deskripsi: "Peci rajut dengan motif belah ketupat yang rapi.",
-        gambar: "images/peci-habib.jpg",
+        gambar: "peci-habib.jpg",
         shopee: "https://id.shp.ee/aywsvQHG"
     },
     {
@@ -27,7 +27,7 @@ const produk = [
         kategori: "boneka",
         harga: 624000,
         deskripsi: "Boneka rajut dengan detail pakaian berwarna cerah.",
-        gambar: "images/boneka-goofy.jpg",
+        gambar: "boneka-goofy.jpg",
         shopee: "https://id.shp.ee/darnJxR1"
     },
     {
@@ -36,7 +36,7 @@ const produk = [
         kategori: "tas",
         harga: 336000,
         deskripsi: "Tempat ponsel berbentuk kodok yang lucu.",
-        gambar: "images/tas-kodok.jpg",
+        gambar: "tas-kodok.jpg",
         shopee: "https://id.shp.ee/ExokUTXd"
     },
     {
@@ -45,7 +45,7 @@ const produk = [
         kategori: "aksesoris",
         harga: 50000,
         deskripsi: "Wadah parfum mungil berhias bunga.",
-        gambar: "images/tempat-parfum.jpg",
+        gambar: "tempat-parfum.jpg",
         shopee: "https://id.shp.ee/wjkGBvwG"
     },
     {
@@ -54,7 +54,7 @@ const produk = [
         kategori: "fashion",
         harga: 147000,
         deskripsi: "Alas kaki rajut yang hangat.",
-        gambar: "images/sleeper.jpg",
+        gambar: "sleeper.jpg",
         shopee: "https://id.shp.ee/ASS2MsWA"
     },
     {
@@ -63,7 +63,7 @@ const produk = [
         kategori: "tas",
         harga: 245000,
         deskripsi: "Tas rajut mungil dengan motif bunga.",
-        gambar: "images/blossom-bag.jpg",
+        gambar: "blossom-bag.jpg",
         shopee: "https://id.shp.ee/v47QTFxw"
     },
     {
@@ -72,7 +72,7 @@ const produk = [
         kategori: "tas",
         harga: 98000,
         deskripsi: "Tas selempang berbentuk burung hantu.",
-        gambar: "images/owl-bag.jpg",
+        gambar: "owl-bag.jpg",
         shopee: "https://id.shp.ee/nDyobWRV"
     },
     {
@@ -81,7 +81,7 @@ const produk = [
         kategori: "fashion",
         harga: 816000,
         deskripsi: "Cardigan rajut bernuansa ungu dan kuning.",
-        gambar: "images/cardigan.jpg",
+        gambar: "cardigan.jpg",
         shopee: "https://id.shp.ee/wh8q14LP"
     },
     {
@@ -90,7 +90,7 @@ const produk = [
         kategori: "tas",
         harga: 315000,
         deskripsi: "Tas rajut berhias rumbai yang elegan.",
-        gambar: "images/tas-kavera.jpg",
+        gambar: "tas-kavera.jpg",
         shopee: "https://id.shp.ee/ABHgCMoC"
     },
     {
@@ -99,7 +99,7 @@ const produk = [
         kategori: "tas",
         harga: 405000,
         deskripsi: "Tas motif granny square hitam dan putih.",
-        gambar: "images/tas-granny.jpg",
+        gambar: "tas-granny.jpg",
         shopee: "https://id.shp.ee/taNzFjja"
     }
 ];
@@ -192,10 +192,10 @@ function renderRekomendasi() {
 
 // Beranda: kategori produk
 const kategoriProduk = [
-    { key: "tas", nama: "Tas", gambar: "images/tas-kavera.jpg" },
-    { key: "fashion", nama: "Fashion", gambar: "images/cardigan.jpg" },
-    { key: "aksesoris", nama: "Aksesoris", gambar: "images/bucket-hat.jpg" },
-    { key: "boneka", nama: "Boneka", gambar: "images/boneka-goofy.jpg" }
+    { key: "tas", nama: "Tas", gambar: "tas-kavera.jpg" },
+    { key: "fashion", nama: "Fashion", gambar: "cardigan.jpg" },
+    { key: "aksesoris", nama: "Aksesoris", gambar: "bucket-hat.jpg" },
+    { key: "boneka", nama: "Boneka", gambar: "boneka-goofy.jpg" }
 ];
 
 function renderKategori() {
